@@ -38,7 +38,7 @@ Curso completo sobre **Claude Cowork** (Projects no claude.ai), recurso por recu
 
 HTML estático com Tailwind CDN. Sem build step — abre direto no browser ou via GitHub Pages.
 
-Padrão visual: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-cccoworkfull).
+Padrão visual: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-cccoworkfull/).
 
 ## Estrutura de arquivos
 
